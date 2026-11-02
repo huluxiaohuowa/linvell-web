@@ -63,6 +63,16 @@ The 0.2.10 local account check used DSH 0.2.1-rc.5 with upstream dsh-TUI source 
 [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI#readme)
 
 
+## Task workspaces and review comments (0.2.11)
+
+Project → New Task Workspace… creates a named branch and Git worktree from HEAD, then opens it in a separate native window. Files, terminals and new agents use that directory. Uncommitted changes stay in the original checkout. Task Workspaces… reopens tasks or existing worktrees; managed task sessions stay in their own directory. Creation currently requires a local repository with at least one commit.
+
+Task names persist across restarts. Existing worktrees remain user-owned. Remove a Linvell-created task only after closing its window and stopping its agents; removal refuses dirty or locked worktrees and keeps the branch and commits.
+
+Select editor code and use Add Review Comment… from the context menu or Project menu. In Source Control → Changes, select a working-tree, staged or untracked diff line and add a comment. The workspace-relative path, old/new line numbers, source snapshot and feedback are saved locally per workspace and SSH host. Commit-history diffs are not included.
+
+Project → Review Comments… previews saved comments, removes individual entries, copies a combined draft or pastes it into a selected live agent in the exact workspace and host. Start or resume that session first. Paste requires bracketed-paste support and never presses Enter; inspect and submit the draft in the agent. Comments stay saved until you remove them. Locations are snapshots, so verify current code before editing.
+
 ## Local agents on SSH projects with Mutagen
 
 An SSH workspace offers This Mac and SSH Host execution. SSH Host runs the installed remote CLI in that project. This Mac uses an isolated local replica and requires optional Mutagen; it does not require SSHFS or macFUSE. If missing, the panel shows the installation command:
