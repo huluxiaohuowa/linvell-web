@@ -98,6 +98,7 @@
     panel.setAttribute('aria-labelledby', tab.id);
     rail.style.transform = `translateX(${index * 100}%)`;
     image.getAnimations().forEach(a => a.cancel());
+    image.width = next.naturalWidth; image.height = next.naturalHeight;
     image.src = tab.dataset.image; image.alt = tab.dataset.alt; link.href = tab.dataset.image;
     caption.dataset.en = tab.dataset.captionEn; caption.dataset.zh = tab.dataset.captionZh;
     renderCaption();
