@@ -156,4 +156,10 @@ html:not(.js) .flow-node{display:none}
 @media(max-width:1000px){.scene-controls{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.scene-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-.brew-install{margin-top:var(--space-lg);min-width:0}.brew-install h3{font-size:var(--text-md);line-height:24px;letter-spacing:0}.brew-install pre{margin:var(--space-xs) 0 0;padding:var(--space-sm);background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:12px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}.brew-install code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;user-select:all}
+.brew-install{margin-top:var(--space-lg);min-width:0}
+
+/* Benefit cards answer the pointer with a tinted border and a soft shadow. */
+.js .benefits article{position:relative;transition:opacity .8s var(--motion),transform .8s var(--motion),border-color 220ms ease}
+.benefits article::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 14px 34px var(--shadow);opacity:0;pointer-events:none;transition:opacity 220ms ease}
+@media(hover:hover) and (pointer:fine){.benefits article:hover{border-color:var(--green)}.benefits article:hover::after{opacity:1}}
+@media(prefers-reduced-motion:reduce){.js .benefits article,.benefits article::after{transition:none}}.brew-install h3{font-size:var(--text-md);line-height:24px;letter-spacing:0}.brew-install pre{margin:var(--space-xs) 0 0;padding:var(--space-sm);background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:12px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}.brew-install code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;user-select:all}

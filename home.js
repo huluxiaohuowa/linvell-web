@@ -44,9 +44,9 @@
         reveals.unobserve(entry.target);
       }
     }, { threshold: .12, rootMargin: '0px 0px -24px 0px' });
-    document.querySelectorAll('.section-head, .benefits article, .feature-list article, .detail, .terminal, .feature-shot, .plugin-layout, .faq > div, .download').forEach((element, index) => {
+    document.querySelectorAll('.section-head, .benefits article, .agent-benefits article, .feature-list article, .detail, .terminal, .feature-shot, .plugin-layout, .faq > div, .download').forEach((element, index) => {
       element.setAttribute('data-reveal', '');
-      if (element.matches('.benefits article, .feature-list article')) element.style.transitionDelay = `${index % 3 * 70}ms`;
+      if (element.matches('.benefits article, .agent-benefits article, .feature-list article')) element.style.transitionDelay = `${index % 3 * 70}ms`;
       reveals.observe(element);
     });
   }
