@@ -2,7 +2,6 @@
  * paper: #f3f5ec · accent: #296d4c · display: Manrope · body: Manrope · hero: Stage · nav: floating compact · footer: single colophon · signature: a real native workspace progressing from preview to Git and project tools
  * axes: light/grotesk-sans/chromatic-green · posture: restrained · imagery: actual installed 0.2.0 captures · job: try · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R5 V4 · weakest: H, kept the hero short and gave the real app most of the horizontal space */
-/* Hallmark · waive 2b · single neutral ramp on hero title · landing-page-design explicitly requires a neutral text gradient */
 /* Hallmark · waive 44c · headline and download fit the first screen · the large real workspace capture intentionally continues below the fold */
 /* Hallmark · waive 77 · final download is a short action band · the full product argument precedes it and does not need repeating */
 /* Hallmark · product motion revision · Motion explains the real preview, Git and project-tool workflow. */
@@ -17,7 +16,7 @@ html{scroll-padding-top:var(--space-4xl);color-scheme:light}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--text-md)/1.5 var(--font-body);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none;text-underline-offset:4px}
 p{margin:0;text-wrap:pretty}h1,h2,h3{margin:0;min-width:0;overflow-wrap:break-word;text-wrap:balance;font-weight:500}
-h1{font-size:var(--text-display);line-height:1;letter-spacing:-.055em;max-width:680px;background:linear-gradient(90deg,var(--heading-start),var(--heading-end));background-clip:text;-webkit-background-clip:text;color:var(--clear)}
+h1{font-size:var(--text-display);line-height:1;letter-spacing:-.055em;max-width:680px;color:var(--ink)}
 h2{font-size:var(--text-section);line-height:1;letter-spacing:-.045em}h3{font-size:var(--text-title);line-height:32px;letter-spacing:-.025em}
 img{display:block;max-width:100%;height:auto}figure{margin:0;min-width:0}button{font:inherit;cursor:pointer}button,a,summary{-webkit-tap-highlight-color:var(--clear)}
 :focus-visible{outline:3px solid var(--green);outline-offset:4px}
@@ -25,7 +24,7 @@ a:hover{color:var(--green)}a:active,button:active,summary:active{transform:trans
 button:disabled{opacity:.5;cursor:not-allowed;transform:none}
 .container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
 .skip{position:absolute;top:-96px;left:16px;padding:var(--space-sm) var(--space-md);background:var(--ink);color:var(--paper);z-index:20}.skip:focus{top:16px}
-.site-header{display:flex;align-items:center;justify-content:space-between;gap:var(--space-2xl);width:max-content;max-width:calc(100% - 32px);margin:var(--space-lg) auto 0;padding:var(--space-sm) var(--space-lg);background:var(--glass);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:9999px;position:relative;z-index:10}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:var(--space-2xl);width:max-content;max-width:calc(100% - 32px);margin:var(--space-lg) auto 0;padding:var(--space-sm) var(--space-lg);background:var(--paper);border:1px solid var(--line);border-radius:12px;position:relative;z-index:10}
 .brand{display:flex;align-items:center;gap:var(--space-xs);flex-shrink:0}.brand img:first-child{width:36px;height:36px}.wordmark{width:124px;height:auto}
 nav{display:flex;align-items:center;gap:var(--space-lg);font-size:var(--text-sm);font-weight:600}nav a{white-space:nowrap;min-height:44px;display:flex;align-items:center}
 nav button{background:var(--clear);color:var(--ink);border:1px solid var(--line);border-radius:9999px;padding:var(--space-xs) var(--space-sm);min-height:44px}nav button:hover{background:var(--surface)}
@@ -73,11 +72,11 @@ body{position:relative;isolation:isolate}
 html{color-scheme:dark;background:var(--paper)}
 .brand .wordmark{filter:brightness(0) invert(1)}
 .primary{background:var(--green);color:var(--accent-ink)}.primary:hover{color:var(--accent-ink)}
-.hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--space-2xl);min-height:0;padding-block:80px var(--space-3xl)}
+.hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--space-2xl);min-height:0;padding-block:64px var(--space-3xl)}
 .hero-copy{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-xl);align-items:center}
 .hero-support{justify-self:end;width:100%;max-width:384px}.hero-support .description{margin-top:0}.hero-support .actions{margin-top:var(--space-lg)}
 .product{width:100%;max-width:1120px;align-self:center;perspective:1400px}
-.product a{border-radius:16px;box-shadow:0 32px 80px var(--shadow),0 0 0 1px var(--stage-edge)}
+.product a{border-radius:16px;box-shadow:0 16px 40px var(--shadow),0 0 0 1px var(--stage-edge)}
 .product img{width:100%;height:auto}
 .product figcaption{display:flex;justify-content:space-between;gap:var(--space-md);font-size:var(--text-sm)}
 .benefits article,.detail,.terminal,.questions{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(16px)}
@@ -115,21 +114,21 @@ html{color-scheme:dark;background:var(--paper)}
 @media(max-width:800px){.tools-story{grid-template-columns:minmax(0,1fr)}.tools-story>div{grid-row:1}}
 
 /* A project workspace: measured grid, branch geometry, and a real workflow tour. */
-.workspace-backdrop{position:absolute;inset:0 0 auto;height:1280px;z-index:-1;pointer-events:none;overflow:clip;background-image:linear-gradient(var(--grid-line) 1px,var(--clear) 1px),linear-gradient(90deg,var(--grid-line) 1px,var(--clear) 1px);background-size:80px 80px}
-.workspace-backdrop svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--trace-line);stroke-width:1.5}
+.workspace-backdrop{position:absolute;inset:0 0 auto;height:1280px;z-index:-1;pointer-events:none;overflow:clip}
+.workspace-backdrop svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--trace-line);stroke-width:1;opacity:.65}
 .workspace-backdrop circle{fill:var(--paper);stroke:var(--green)}
 .hero{gap:var(--space-xl)}
 .workspace-tour{max-width:1120px;width:100%;align-self:center;margin-top:var(--space-md)}
 .scene-controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-md)}
-.scene-tab{min-height:48px;text-align:left;padding:var(--space-xs) var(--space-md);border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--muted);font-size:var(--text-sm);white-space:nowrap;transition:opacity .2s var(--motion)}
-.scene-tab[aria-selected=true]{color:var(--green);border-color:var(--green);background:var(--surface)}.scene-tab:hover{color:var(--ink)}
+.scene-tab{min-height:48px;text-align:left;padding:var(--space-xs) var(--space-md);border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--muted);font-size:var(--text-sm);white-space:nowrap;transition:background-color .2s var(--motion),color .2s var(--motion)}
+.scene-tab[aria-selected=true]{color:var(--green);border-color:var(--line);background:var(--surface)}.scene-tab:hover{color:var(--ink);background:var(--surface)}
 .scene-rail{position:relative;height:1px;background:var(--line);margin-top:var(--space-md)}
 .scene-rail span{display:block;width:25%;height:2px;background:var(--green);transform:translateX(0);transition:transform .5s var(--motion)}
 .workspace-tour+.product{margin-top:var(--space-xs)}
 .workspace-tour+.product a{background:var(--surface);overflow:clip}
 .workspace-tour+.product img{aspect-ratio:2874/1722;object-fit:contain}
 
-html:not(.js) .workspace-tour{display:none}@media(max-width:640px){.scene-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-xs)}.scene-tab{padding:var(--space-xs) var(--space-sm);font-size:14px}.workspace-tour{margin-top:0}.workspace-backdrop{background-size:64px 64px}.workspace-backdrop svg{opacity:.5}}
+html:not(.js) .workspace-tour{display:none}@media(max-width:640px){.scene-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-xs)}.scene-tab{padding:var(--space-xs) var(--space-sm);font-size:14px}.workspace-tour{margin-top:0}.workspace-backdrop svg{opacity:.5}}
 @media(prefers-reduced-motion:reduce){.scene-rail span{transition:none}}
 .scene-tab[aria-busy=true]{cursor:progress}
 @media(prefers-reduced-motion:reduce){.js [data-reveal]:not(.revealed){opacity:1;transform:none}.motion-running .hero .product,.motion-running .site-header,.motion-running .hero h1,.motion-running .hero .description,.motion-running .hero .actions,.motion-running .hero .availability{animation:none}}
