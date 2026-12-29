@@ -1,6 +1,8 @@
 main:
   push:
     - name: Deploy to EdgeOne Makers
+      git:
+        enable: false
       stages:
         - name: Notify Makers
           image: cnbcool/webhook

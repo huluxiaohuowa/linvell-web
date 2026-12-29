@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" role="img" aria-label="Linvell">
-  <defs><linearGradient id="jade" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#123C32"/><stop offset=".48" stop-color="#316F56"/><stop offset="1" stop-color="#174B3B"/></linearGradient></defs>
+  <defs><linearGradient id="jade" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#10204b"/><stop offset=".48" stop-color="#244075"/><stop offset="1" stop-color="#172757"/></linearGradient></defs>
   <g fill="url(#jade)" fill-rule="evenodd">
     <path d="M27 31C40 27 57 26 65 29L64 34C53 36 49 41 49 55V134C49 146 53 149 66 149H90C109 149 119 135 126 117L132 119L121 160H15V154C27 152 30 149 30 136V54C30 42 27 38 16 36Z"/>
     <path d="M156 30C166 39 169 46 162 52C156 58 145 53 145 45C145 39 150 34 156 30ZM141 88L169 80V139C169 150 174 153 184 155V160H137V155C148 153 151 150 151 139V104C151 94 148 92 141 92Z"/>

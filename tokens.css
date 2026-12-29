@@ -1,8 +1,9 @@
 :root {
-  --paper:#f3f5ec; --surface:#e5ecdf; --white:#fffef7; --ink:#1e3529; --muted:#52675b; --green:#296d4c; --line:#c5d3c5; --accent-ink:#f4fff6;
-  --dark:#181818; --light-ink:#f5f5ef; --light-muted:#b7c3ba; --dark-line:#455049; --mint:#b1f4cf;
-  --heading-start:#12261b; --heading-end:#596b5d; --clear:transparent; --glass:rgb(243 245 236 / .94); --shadow:rgb(27 54 37 / .12);
-  --stage-edge:rgb(46 110 75 / .24); --grid-line:rgb(46 110 75 / .055); --trace-line:rgb(46 110 75 / .18); --flow-copper:#b76a37; --copper-line:rgb(183 106 55 / .16);
+  --paper:#f8faff; --surface:#edf2ff; --white:#fff; --ink:#121e42; --muted:#495b7b; --green:#2157cc; --line:#d6dff2; --accent-ink:#fff;
+  --dark:#101933; --light-ink:#f6f8ff; --light-muted:#c3cee6; --dark-line:#354665; --mint:#70eddf;
+  --heading-start:#111b3c; --heading-end:#364674; --clear:transparent; --glass:rgb(255 255 255 / .8); --shadow:rgb(37 67 140 / .12);
+  --stage-edge:rgb(76 110 188 / .22); --grid-line:rgb(38 89 179 / .03); --trace-line:rgb(0 159 197 / .16); --flow-copper:#7155eb; --copper-line:rgb(115 75 245 / .15);
+  --spectrum:linear-gradient(105deg,#009679 0%,#008aaa 27%,#2068ed 57%,#7644df 95%);
   --font-body:Manrope,"PingFang SC",sans-serif; --motion:cubic-bezier(.22,1,.36,1);
   --container:1328px; --gap:32px; --gutter:48px;
   --space-xs:8px; --space-sm:12px; --space-md:16px; --space-lg:24px; --space-xl:32px; --space-2xl:48px; --space-3xl:64px; --space-4xl:96px;

@@ -19,13 +19,20 @@ The Linvell-maintained tap provides the signed, notarized Universal app. GitHub 
 
 Static HTML/CSS/JavaScript. No build step, dependencies or app-build workflow.
 
-Published by GitHub Pages from `main` at `/`, with the custom domain in `CNAME`. Application binaries are built and notarized on GitHub-hosted macOS CI in the Linvell repository and distributed separately through GitHub Releases.
+## Publishing both production sites
+
+- [International](https://linvell.fuluwa.top/) uses GitHub Pages from GitHub `main` at `/`. Only this domain is listed in `CNAME`.
+- [Mainland China](https://linvell.huluxiaohuowa.cn/) uses Tencent EdgeOne Makers from CNB `huluxiaohuowa/linvell-web` on `main`. The push pipeline in `.cnb.yml` notifies Makers.
+
+Run `git remote get-url --push --all origin` and check both GitHub and CNB destinations. Push the same reviewed commit to both with `git push origin main` when both are configured. Otherwise push to GitHub and `git push tencent main` separately. Verify the two remote SHAs, then run `node tests/verify-sites.cjs` from this directory after deployment. If the bytes differ, inspect Pages and the CNB pipeline and EdgeOne production environment independently. A successful Git push alone does not prove deployment.
+
+ Application binaries are built and notarized on GitHub-hosted macOS CI in the Linvell repository and distributed separately through GitHub Releases.
 
 ```sh
 python3 -m http.server 4090 --bind 127.0.0.1
 ```
 
-The homepage feature captures show the installed Linvell 0.2.0 app in English: Git history, working changes, Markdown preview, rendered HTML, the terminal and Project Tools. The Agent workbench section uses the original user-supplied image, and covers existing CLI selection, session resume and keeping the agent running while browsing files. Each uses a public sample workspace without a control overlay. A product workflow tour moves between real HTML preview, Git history, changes and Project Tools captures. Its connected step indicator, workspace entrance and scroll reveals respect reduced motion. The tour continues after hover, focus and manual selection; there is no pause control. Background-tab work is throttled, and the system reduced-motion preference is respected. The light workbench background uses a fine grid and native SVG branch paths with moving green and copper nodes, running continuously and respecting the system reduced-motion preference. Screenshots open in a keyboard-accessible native dialog. The homepage uses `home.css` and `tokens.css`; documentation pages retain `style.css`. The earlier `assets/preview.*` captures remain available. `assets/icon.png` comes from the shared Linvell gourd icon. English and Chinese copy are switched locally without analytics or accounts.
+The homepage feature captures show the installed Linvell 0.2.0 app in English: Git history, working changes, Markdown preview, rendered HTML, the terminal and Project Tools. The Agent workbench section uses the original user-supplied image, and covers existing CLI selection, session resume and keeping the agent running while browsing files. Each uses a public sample workspace without a control overlay. A product workflow tour moves between real HTML preview, Git history, changes and Project Tools captures. Its connected step indicator, workspace entrance and scroll reveals respect reduced motion. The tour continues after hover, focus and manual selection; there is no pause control. Background-tab work is throttled, and the system reduced-motion preference is respected. The cool white workbench uses SVG branch paths with moving jade and violet nodes, running continuously and respecting the system reduced-motion preference. Screenshots open in a keyboard-accessible native dialog. The homepage uses `home.css` and `tokens.css`; documentation pages retain `style.css`. The earlier `assets/preview.*` captures remain available. `assets/icon.png` comes from the shared Linvell gourd icon. English and Chinese copy are switched locally without analytics or accounts.
 
 The bilingual [usage guide](guide.html) is published on the website. Repository Markdown sources: [English](docs/guide.en.md), [中文](docs/guide.zh.md). Keep the HTML and both Markdown guides aligned with the actual app release.
 

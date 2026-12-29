@@ -1,14 +1,4 @@
-/* Hallmark · shape: Workbench · genre: modern-minimal · theme: brand · redesign: full
- * paper: #f3f5ec · accent: #296d4c · display: Manrope · body: Manrope · hero: Stage · nav: floating compact · footer: single colophon · signature: a real native workspace progressing from preview to Git and project tools
- * axes: light/grotesk-sans/chromatic-green · posture: restrained · imagery: actual installed 0.2.0 captures · job: try · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S5 R5 V4 · weakest: H, kept the hero short and gave the real app most of the horizontal space */
-/* Hallmark · waive 44c · headline and download fit the first screen · the large real workspace capture intentionally continues below the fold */
-/* Hallmark · waive 77 · final download is a short action band · the full product argument precedes it and does not need repeating */
-/* Hallmark · product motion revision · Motion explains the real preview, Git and project-tool workflow. */
-/* Hallmark · imagery: six distinct captures of the installed application, joined by an interactive product workflow. */
-/* Hallmark · waive 79 · final raster has Git screenshot from y386 through the fold · animated product is missed by the measurement during its entrance; settled image is checked separately */
-/* Hallmark · waive 80 · user requests moving branch geometry in the background · decorative paths do not substitute for the six real product captures */
-@import url('tokens.css');
+@import url('tokens.css?v=jade3');
 @font-face{font-family:Manrope;src:url('assets/manrope.woff2') format('woff2');font-weight:400 700;font-style:normal;font-display:swap}
 *{box-sizing:border-box}
 html,body{overflow-x:clip}
@@ -135,7 +125,7 @@ html:not(.js) .workspace-tour{display:none}@media(max-width:640px){.scene-contro
 @media(max-width:800px){.hero{padding-top:var(--space-2xl);gap:var(--space-xl)}.hero-copy{grid-template-columns:minmax(0,1fr);gap:var(--space-lg)}.hero-support{justify-self:start;max-width:480px}.hero h1{font-size:60px;line-height:1}.hero-support .description{max-width:480px}.hero-support .actions{margin-top:var(--space-md)}.editing-grid,.terminal-story{grid-template-columns:minmax(0,1fr)}.product figcaption{flex-direction:column;gap:var(--space-xs)}.terminal-story{gap:var(--space-lg)}}
 @media(max-width:640px){.hero h1{font-size:48px}.product a{border-radius:8px}.feature-shot,.detail,.terminal{padding:var(--space-xs)}.image-viewer{padding:var(--space-sm)}}
 
-/* Light native workbench with moving branch nodes, no atmospheric glow. */
+/* Workspace branch paths */
 html{color-scheme:light}.brand .wordmark{filter:none}
 .workspace-backdrop{position:fixed;inset:0;height:100%;background-size:80px 80px}
 .workspace-backdrop svg{height:100%;stroke-width:2}
@@ -163,3 +153,50 @@ html:not(.js) .flow-node{display:none}
 .benefits article::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 14px 34px var(--shadow);opacity:0;pointer-events:none;transition:opacity 220ms ease}
 @media(hover:hover) and (pointer:fine){.benefits article:hover{border-color:var(--green)}.benefits article:hover::after{opacity:1}}
 @media(prefers-reduced-motion:reduce){.js .benefits article,.benefits article::after{transition:none}}.brew-install h3{font-size:var(--text-md);line-height:24px;letter-spacing:0}.brew-install pre{margin:var(--space-xs) 0 0;padding:var(--space-sm);background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:12px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}.brew-install code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;user-select:all}
+
+/* Shared with the blue and jade app icon. */
+.workspace-backdrop{
+  background:radial-gradient(ellipse at 5% 44%,#a2f5eb5c,transparent 43%),
+    radial-gradient(ellipse at 100% 49%,#c3bdff61,transparent 45%),
+    linear-gradient(180deg,#f8fbff,#edf5ff 60%,var(--paper));
+}
+.workspace-backdrop svg{stroke-width:1.2;opacity:.54}
+.workspace-backdrop .flow-node{fill:#00b99b}
+.site-header{background:rgb(255 255 255 / .78);border-color:#ffffff;box-shadow:0 8px 32px #234b9e0d,0 0 0 1px #315db21a;backdrop-filter:blur(22px)}
+.brand img:first-child{width:44px;height:44px;filter:drop-shadow(0 3px 4px #163d9524)}
+.brand .wordmark{width:110px}
+.hero-copy{max-width:1120px;width:100%;margin:auto}
+.hero h1{font-weight:700;line-height:1.075;letter-spacing:-.056em;color:var(--ink)}
+.hero h1 span{background:var(--spectrum);background-clip:text;-webkit-background-clip:text;color:transparent;padding:.04em .08em .07em 0}
+html[lang=zh-CN] .hero h1{line-height:1.22;letter-spacing:-.035em}
+.hero-support .description{font-weight:500}
+.primary,.primary:hover{border:0;border-radius:14px;background:linear-gradient(120deg,#126af2,#4055ed);color:#fff;box-shadow:inset 0 1px 1px #ffffff75,0 7px 18px #2356e52e;padding-inline:22px;gap:10px;font-weight:650}
+.primary:before{content:"";width:19px;height:19px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4'/%3E%3C/svg%3E") center/contain no-repeat}
+.scene-controls{gap:4px}
+.scene-tab,.scene-tab[aria-selected=true],.scene-tab:hover{background:transparent;text-align:center;border:0;padding:8px 4px;font-weight:550}
+.scene-tab[aria-selected=true]{color:var(--ink);font-weight:700}
+.scene-tab:hover{color:var(--green)}
+.scene-rail{margin-top:2px;background:#7e9dd14d}
+.scene-rail span{height:3px;border-radius:4px;background:var(--spectrum)}
+.workspace-tour+.product{margin-top:0}
+.product a{box-shadow:0 30px 65px -26px #283e8e56,0 8px 20px #344e9b12,0 0 0 1px #687ea932}
+.benefits article,.detail,.terminal,.questions,.feature-shot{border-radius:20px;box-shadow:0 12px 40px -25px #2949873d}
+.benefits h3,.agent-benefits h3{font-weight:650}
+.benefits h3:before{content:"";display:block;width:32px;height:4px;background:var(--spectrum);border-radius:4px;margin-bottom:18px}
+@media(min-width:801px){
+  .site-header{width:min(1120px,calc(100% - 80px));border-radius:22px;padding:10px 22px}
+  .hero{padding-top:56px;gap:24px}
+  .hero-support{justify-self:start;max-width:440px;border-left:1px solid #acbfe366;padding-left:clamp(22px,3vw,50px)}
+  .hero h1{font-size:clamp(46px,5.35vw,76px)}
+}
+@media(max-width:800px){
+  .hero h1{font-size:clamp(36px,10.7vw,60px)}
+  .hero{gap:22px;padding-top:36px}
+  .brand img:first-child{width:39px;height:39px}
+  .brand .wordmark{width:98px}
+  .scene-tab{font-size:13px;min-height:40px}
+}
+@media(max-width:640px){
+  .scene-tab[aria-selected=true]{background:#ffffffb8;color:#174bcb;box-shadow:0 1px 5px #184fb11f}
+}
+@media(forced-colors:active){.hero h1 span{color:CanvasText}}
