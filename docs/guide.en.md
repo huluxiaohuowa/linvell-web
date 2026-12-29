@@ -1,6 +1,18 @@
 # Linvell guide
 
-Checked against Linvell 0.2.10 on October 31, 2026.
+## Quick navigation and tabs
+
+Press ⌘P. Type a filename or file:line, : for a line, > for commands, @ for text-based symbols, # for project text, ^ for open tabs, ~ for SSH hosts, ! for Agent sessions, or % to find and copy a Git branch name. Type ? for help. Agent search uses the current provider’s loaded list and can open the Agents sidebar with your query.
+
+Right-click a tab to pin it or wrap tabs across up to three rows. Close Other Tabs keeps pinned documents. The chevron beside the tabs opens tab search.
+
+In Settings → Appearance, hover over a theme to preview it and click to apply. Import from VS Code accepts settings.json, keybindings.json and JSON themes with editor.background. Review changes before importing. Only supported editor settings, palette colors and unconditional single-key combinations with Command or Control are mapped. Conflicting shortcuts, extensions, scripts and commands are skipped.
+
+## History and workspace trust
+
+Open a file and choose View → Local History. Select a version to compare it with the editor, restore text as an undoable edit or save a copy. Auto-save still applies. Snapshots cover saves, detected external edits to open documents and tracked Git discards. Untracked files go to Trash. The app keeps up to 30 snapshots or 64 MiB per path and host in ~/Library/Application Support/Linvell/History on this Mac, including SSH content. Individual snapshots are limited to 32 MiB and remote reads use the SSH file limit.
+
+View → Workspace Trust controls project tasks, Agent launches, automatic plugin loading, language services and scheduled fetches by folder and host. Restricted mode does not isolate the terminal or stop already running processes. In a trusted project, click a missing-server message in the status bar to open Project Settings. Python and JavaScript/TypeScript support managed installation. Other languages use an installed SDK or a custom server.
 
 ## Install and update
 
